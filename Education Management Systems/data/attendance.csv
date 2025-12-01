@@ -1,0 +1,4 @@
+id,student_id,course_id,date,status
+1,1,1,2025-01-02,Present
+2,10,201,2020-03-25,present
+3,3,Python,2025-12-01,Present
